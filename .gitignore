@@ -31,3 +31,14 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Node / Vite ###
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+
+### Backend ###
+backend/target/
+backend/.env

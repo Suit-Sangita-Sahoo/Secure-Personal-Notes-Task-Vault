@@ -32,8 +32,9 @@ function Vault() {
 
         try {
 
+            const API_BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:8080";
             const response = await axios.get(
-                "http://localhost:8080/api/vault/credentials",
+                `${API_BASE_URL}/api/vault/credentials`,
                 {
                     headers: {
                         Authorization: `Bearer ${token}`
@@ -78,8 +79,9 @@ function Vault() {
             setLoading(true);
             setMessage("");
 
+            const API_BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:8080";
             await axios.post(
-                "http://localhost:8080/api/vault/credentials",
+                `${API_BASE_URL}/api/vault/credentials`,
                 {
                     title: title,
                     username: username,

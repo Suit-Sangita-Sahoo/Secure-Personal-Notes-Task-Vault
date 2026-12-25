@@ -2,7 +2,7 @@ import api from "./api";
 
 export const loginUser = async (data) => {
     const response = await api.post(
-        "/api/auth/login",
+        "/auth/login",
         data
     );
 
@@ -11,7 +11,7 @@ export const loginUser = async (data) => {
 
 export const registerUser = async (data) => {
     const response = await api.post(
-        "/api/auth/register",
+        "/auth/register",
         data
     );
 

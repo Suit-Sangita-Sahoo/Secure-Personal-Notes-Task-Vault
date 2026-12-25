@@ -172,8 +172,9 @@ function Register() {
         try {
             setLoading(true);
 
+            const API_BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:8080";
             const response = await axios.post(
-                "http://localhost:8080/api/auth/register",
+                `${API_BASE_URL}/api/auth/register`,
                 {
                     username: username.trim(),
                     email: email.trim(),
